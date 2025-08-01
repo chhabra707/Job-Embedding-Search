@@ -1,0 +1,178 @@
+.jes-search-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.job-description-list {
+  list-style: none !important;
+  padding-left: 0 !important;
+  margin: 0.5rem 0;
+}
+
+.job-description-list li.job-desc {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+  font-size: 1rem;
+}
+
+.jes-search-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.jes-search-form input[type="text"] {
+    flex-grow: 1;
+    padding: 8px 12px;
+}
+
+.jes-results-container {
+    margin-top: 20px;
+}
+
+.jes-results ul {
+    list-style: none;
+    padding: 0;
+}
+
+.jes-result {
+    padding: 15px;
+    margin-bottom: 5px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.jes-results .similarity {
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+.error {
+    color: #f44336;
+}
+/* In your search.css file */
+.jes-query-info {
+    background: #f8f9fa;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    border-left: 4px solid #0073aa;
+}
+
+.jes-query-info small {
+    color: #6c757d;
+    display: block;
+    margin-top: 5px;
+    font-style: italic;
+}
+
+.featured-job {
+    position: relative;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(255,197,7,0.15);
+}
+
+.featured-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.featured-badge {
+    background: #ffc107;
+    color: #333;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.featured-percentage {
+    color: #e67e22;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.job-meta {
+    display: flex;
+    gap: 15px;
+    margin: 0px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+.job-footer {
+  display: none;
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.view-job {
+   display: none
+}
+
+/* Loading animation */
+.jes-loading {
+    text-align: center;
+    padding: 30px;
+}
+
+.jes-loading-spinner {
+    border: 3px solid rgba(0,0,0,0.1);
+    border-radius: 50%;
+    border-top: 3px solid #3498db;
+    width: 30px;
+    height: 30px;
+    animation: jes-spin 1s linear infinite;
+    margin: 0 auto 15px;
+}
+
+@keyframes jes-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Job entry animation */
+.jes-results-list {
+    position: relative;
+}
+
+.jes-result {
+    transform: translateY(10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.jes-result.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.jes-result.featured-job {
+    background: #f0f0f0;
+}
+
+.job-description-list {
+  list-style: none !important;
+  padding-left: 0 !important;
+  margin: 0.5rem 0;
+}
+
+.job-description-list li.job-desc {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+ul.job-description-list li.job-desc {
+  all: unset;
+  display: block;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.jes-result h3 {
+  font-size: 1.1rem;       /* svarer til 16px — samme som body */
+ 
+  margin: 0 0 0.5rem;    /* lidt afstand under titlen */
+  color: inherit;        /* brug temaets tekstfarve */
+}
